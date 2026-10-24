@@ -21,10 +21,11 @@
     {
       "id": "lumenway",
       "title": "Lumenway",
-      "kind": "local scaffold",
+      "kind": "live page + local scaffold",
       "path": "/home/box/library/made/lumenway/",
-      "url": null,
-      "note": "Music navigator scaffold (entry/bridge/landing). Not wired to streaming."
+      "url": "https://schmidtweston-ship-it.github.io/lumenway/",
+      "note": "Music navigator (entry/bridge/landing). Prompt + log scaffold; no Spotify streaming wire.",
+      "verified": "HTTP 200 on 2026-10-24"
     }
   ]
 }

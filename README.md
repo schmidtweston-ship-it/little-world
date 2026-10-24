@@ -37,11 +37,15 @@ python3 -m http.server 8842 --directory /home/box/library/made/little-world
 
 Open http://127.0.0.1:8842/
 
+## Live (verified)
+
+https://schmidtweston-ship-it.github.io/little-world/ — HTTP 200 at ~1:54 PM MDT 2026-10-24.
+
 ## Intentionally unwired
 
 - No multiplayer / accounts
 - No invented meet-cute or birth dates
-- No claim of GitHub Pages URL until shipped and HTTP 200 verified
+- Live URL claimed only after HTTP 200 verified (done 2026-10-24)
 - Hunter Schmidt Family alcove stays placeholder (page itself says members to be added)
 
 ## History gaps flagged into honesty-rail
