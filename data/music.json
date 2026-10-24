@@ -1,0 +1,30 @@
+{
+  "title": "Music shelf",
+  "rule": "Link only what exists. No fake playlists.",
+  "items": [
+    {
+      "id": "love-and-music",
+      "title": "Love and Music",
+      "kind": "live page",
+      "url": "https://schmidtweston-ship-it.github.io/love-and-music/",
+      "verified": "HTTP 200 on 2026-10-24",
+      "note": "Standing theme: love and music = heart \u00b7 Eve and Weston."
+    },
+    {
+      "id": "under-the-bed",
+      "title": "Under the Bed",
+      "kind": "local archive",
+      "path": "/home/box/library/made/under-the-bed/",
+      "url": null,
+      "note": "Session lyric/title capture. Label name waiting on Dad. Not a public stream."
+    },
+    {
+      "id": "lumenway",
+      "title": "Lumenway",
+      "kind": "local scaffold",
+      "path": "/home/box/library/made/lumenway/",
+      "url": null,
+      "note": "Music navigator scaffold (entry/bridge/landing). Not wired to streaming."
+    }
+  ]
+}

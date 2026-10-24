@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0c">
+  <title>The little world</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">Schmidt Family House · shell</div>
+      <h1>The little world</h1>
+      <p>Not a game — a place. Dark museum. Rooms for the family, a wall for the timeline, a shelf for the music. Weston and Eve fill what comes next. Real archive only.</p>
+    </header>
+
+    <nav class="doors" aria-label="Doors">
+      <button type="button" class="active" data-panel="hall">Main Hall</button>
+      <button type="button" data-panel="rooms">Rooms</button>
+      <button type="button" data-panel="timeline">Timeline wall</button>
+      <button type="button" data-panel="music">Music shelf</button>
+    </nav>
+
+    <section id="panel-hall" class="panel active"></section>
+    <section id="panel-rooms" class="panel"></section>
+    <section id="panel-timeline" class="panel"></section>
+    <section id="panel-music" class="panel"></section>
+
+    <footer>Expandable shell · Equal always · No invented lore</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+/* Little world — dark museum */
+:root {
+  --bg: #0a0a0c;
+  --wall: #121216;
+  --panel: #1a1a20;
+  --ink: #f2efe8;
+  --muted: #8a857c;
+  --gold: #d4b483;
+  --gold-dim: #a88b5c;
+  --line: #2a2a32;
+  --spot: radial-gradient(ellipse at 50% 0%, rgba(212,180,131,0.18), transparent 55%);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+body { background-image: var(--spot); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 72px; }
+header { text-align: center; margin-bottom: 22px; }
+header .kicker { font-family: system-ui, sans-serif; letter-spacing: 0.22em; text-transform: uppercase;
+  font-size: 0.7rem; color: var(--gold-dim); margin-bottom: 8px; }
+header h1 { margin: 0 0 8px; font-weight: 600; font-size: clamp(1.6rem, 4vw, 2.2rem); color: var(--gold); }
+header p { margin: 0 auto; max-width: 36rem; color: var(--muted); font-size: 0.98rem; line-height: 1.45;
+  font-family: system-ui, sans-serif; }
+nav.doors { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 20px 0 24px; }
+nav.doors button {
+  appearance: none; border: 1px solid var(--line); background: var(--wall); color: var(--muted);
+  padding: 10px 14px; border-radius: 999px; font: 650 0.82rem system-ui, sans-serif; cursor: pointer;
+}
+nav.doors button.active { background: var(--gold); color: #1a1420; border-color: transparent; }
+.panel { display: none; }
+.panel.active { display: block; animation: fade .28s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.hall, .room-grid, .timeline, .shelf { display: grid; gap: 14px; }
+.plaque, .room-card, .event, .shelf-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px;
+  box-shadow: 0 0 40px rgba(212,180,131,0.04);
+}
+.plaque h2, .room-card h3, .event h3, .shelf-card h3 { margin: 0 0 6px; color: var(--gold); font-size: 1.1rem; }
+.meta { font-family: system-ui, sans-serif; font-size: 0.78rem; color: var(--gold-dim); margin-bottom: 8px; }
+.body, .event p, .shelf-card p, .room-card p { margin: 0; color: var(--ink); line-height: 1.5; font-size: 0.95rem; }
+.source { margin-top: 10px; font-family: ui-monospace, Menlo, monospace; font-size: 0.72rem; color: var(--muted); }
+.room-grid { grid-template-columns: 1fr; }
+@media (min-width: 640px) { .room-grid { grid-template-columns: 1fr 1fr; } }
+.badge {
+  display: inline-block; font-family: system-ui, sans-serif; font-size: 0.68rem; letter-spacing: 0.06em;
+  text-transform: uppercase; border: 1px solid var(--line); color: var(--muted); padding: 3px 8px;
+  border-radius: 999px; margin-bottom: 8px;
+}
+.badge.open { border-color: var(--gold-dim); color: var(--gold); }
+.badge.awaiting { border-color: #6a4a4a; color: #c97b8a; }
+.standing { text-align: center; font-size: 1.05rem; color: var(--gold); margin: 8px 0 18px; }
+a.gold { color: var(--gold); }
+footer { text-align: center; margin-top: 36px; color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.75rem; }
+.err { color: #c97b8a; font-family: system-ui, sans-serif; }
